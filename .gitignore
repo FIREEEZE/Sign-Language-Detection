@@ -75,6 +75,10 @@ Thumbs.db
 protoc/bin/
 protoc/lib/
 
+# Large TensorFlow folders (too large for typical repos)
+Tensorflow/models/
+Tensorflow/workspace/
+
 # Local configuration
 .env
 config.local.py
