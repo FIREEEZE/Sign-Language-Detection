@@ -1,0 +1,26 @@
+<annotation>
+	<folder>I_Love_You</folder>
+	<filename>I_Love_You_22.jpg</filename>
+	<path>F:\ML project\dataset\I_Love_You\I_Love_You_22.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>480</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>I_Love_You</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>122</xmin>
+			<ymin>58</ymin>
+			<xmax>319</xmax>
+			<ymax>333</ymax>
+		</bndbox>
+	</object>
+</annotation>
